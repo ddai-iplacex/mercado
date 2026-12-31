@@ -720,8 +720,8 @@ body.lectura {
 .lectura .slide.portada .logo { width: 160px; height: auto; }
 @media (max-width: 699px) { .lectura .cuerpo { grid-template-columns: 1fr; } }
 </style><style>
-:root { --grid: none; }
-.anexo .cuerpo { grid-template-columns: 1fr 1.15fr; gap: 68px; margin-top: 34px; }
+.anexo .cuerpo { grid-template-columns: 1fr 1.15fr; gap: 68px; margin-top: 34px; align-items: start; }
+.anexo .k16 { max-width: none; margin-bottom: 21px; }
 .anexo .ref { max-width: none; margin: 0 0 16px; padding-left: 34px; text-indent: -34px; font-size: 19px; line-height: 1.38; overflow-wrap: anywhere; }
 .anexo .ref span { display: block; text-indent: 0; color: var(--g1); }
 .anexo .criterios, .anexo .criterios tbody th { font-size: 19px; }
@@ -730,6 +730,8 @@ body.lectura {
 .lectura .anexo .cuerpo { grid-template-columns: minmax(0, 1fr); gap: 34px; }
 .lectura .anexo .ref, .lectura .anexo .criterios, .lectura .anexo .criterios tbody th { font-size: var(--t-small); }
 .lectura .anexo .criterios th { width: 34%; padding-right: 13px; }
+
+:root { --grid: none; }
 table, tbody th { font-size: var(--f1); }
 td.num, th.num { width: auto; }
 .inst :is(th, td) { padding-top: 11px; padding-bottom: 11px; }
